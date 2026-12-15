@@ -8,6 +8,11 @@ class Employee:
         
     def greet(self):
         print("Good Morning")
+    
+    # ⭐ static method
+    @staticmethod
+    def greet2():
+        print("Hello There!")
 
 yash = Employee()
 yash.language = "python"  # instance attr
@@ -15,3 +20,4 @@ yash.language = "python"  # instance attr
 print(yash.language)  # python ⭐(class attr > instance attr )
 yash.getinfo()
 yash.greet()
+yash.greet2()
